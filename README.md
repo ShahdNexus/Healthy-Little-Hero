@@ -1,6 +1,11 @@
 ## 🎮 Game Overview
 
-**Healthy Little Hero** takes children on an exciting journey where everyday routines become enjoyable interactive experiences. After choosing their hero, players can access different themed environments, each designed to introduce important life skills through hands-on activities.
+**Healthy Little Hero** takes children on an exciting journey where everyday routines become enjoyable interactive experiences. After choosing their hero, players 
+can access different themed environments, each designed to introduce important life skills through hands-on activities.
+
+
+<img width="1483" height="772" alt="image" src="https://github.com/user-attachments/assets/e739a8e9-f084-4821-ad35-9da1c3c870b1" />
+
 
 ### 🕹️ Interactive Game Activities
 
