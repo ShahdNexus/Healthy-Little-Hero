@@ -4,7 +4,7 @@
 can access different themed environments, each designed to introduce important life skills through hands-on activities.
 
 
-<img width="1483" height="772" alt="image" src="https://github.com/user-attachments/assets/e739a8e9-f084-4821-ad35-9da1c3c870b1" />
+<img width="1487" height="765" alt="image" src="https://github.com/user-attachments/assets/95284851-9202-4baa-aa17-2e6bcec4ce5c" />
 
 
 ### 🕹️ Interactive Game Activities
