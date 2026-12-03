@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Start.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/CharacterSelect.unity
+    guid: 02ee26263de5cdb43b5857ba10295e56
+  - enabled: 1
+    path: Assets/Scenes/GameHub.unity
+    guid: 4f60acb6b80fd17428b2c504a37aed93
+  - enabled: 1
+    path: Assets/Scenes/KitchenGame.unity
+    guid: c92ebc1456abc7945a4530f6e6f89a80
+  - enabled: 1
+    path: Assets/Scenes/RecyclingGame.unity
+    guid: 607396f77414cdf43889b7f31b5802bf
+  - enabled: 1
+    path: Assets/Scenes/HygieneGame.unity
+    guid: 47aec466183d3d0468f966d53dc2f004
+  - enabled: 1
+    path: Assets/Scenes/BrushingTeethGame.unity
+    guid: 765697468a3649cbb31da5bff8c1c6e3
+  m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0
