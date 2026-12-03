@@ -40,6 +40,13 @@ The game includes four different experiences:
 - **Graphics:** 2D Sprites and Animations
 - **Audio:** Background Music, Sound Effects, and Voice Feedback
 - **Data Persistence:** PlayerPrefs
-4. Choose the project folder.
-5. Open the project using Unity.
-6. Open the main game scene and press **Play** to start your adventure!
+
+
+🚀 How to Run
+
+Download or clone the project repository.
+Open Unity Hub.
+Select Add Project from Disk.
+Choose the project folder.
+Open the project using Unity.
+Open the main game scene and press Play to start your adventure!
